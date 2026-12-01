@@ -1,0 +1,40 @@
+# Environment files and credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+service_account*.json
+.npmrc
+.pypirc
+.aws/
+.ssh/
+secrets/
+
+# Dependencies and generated output
+node_modules/
+.next/
+.vercel/
+dist/
+build/
+coverage/
+.cache/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+*.log
+
+# Operating system and editor files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.Spotlight-V100/
+.Trashes/
+*.swp
+*.swo
+*~
