@@ -5,7 +5,7 @@ Orbit is a personal productivity hub: task planning, project boards, reusable li
 ## Start here
 1. Put these files in a private GitHub repository. Keep the original prototype unchanged.
 2. Open the repository in Codex or Claude Code. Read `AGENTS.md`; if Claude Code does not automatically load it, create a root `CLAUDE.md` containing `@AGENTS.md` or explicitly direct it to read AGENTS.md. Maintain instructions only in AGENTS.md.
-3. Ask the agent to review the documents and plan Milestone 1, including any open items and environment setup. Do not request a full build in one step.
+3. Ask Codex to review the documents and propose the Milestone 1 plan, including open items and environment setup. Obtain Product Owner plan approval before implementation; use Claude Code for independent QA and retesting, followed by final Product Owner acceptance. Follow [the development workflow](docs/07-development-workflow.md); do not request a full build in one step.
 4. Provision your own Supabase, Google OAuth, Vercel and OpenAI credentials when needed. Never commit credentials. Free tiers first; verify current quotas, inactivity policies, OAuth token lifetime and pricing before launch.
 
 ## Document map
@@ -18,6 +18,8 @@ Orbit is a personal productivity hub: task planning, project boards, reusable li
 | docs/04-database-schema.md | Proposed physical schema and integrity |
 | docs/05-implementation-plan.md | Incremental milestones and gates |
 | docs/06-testing-criteria.md | Verification and acceptance |
+| [docs/07-development-workflow.md](docs/07-development-workflow.md) | Roles, milestone approvals, independent QA, and evidence |
+| [docs/qa-reports/QA-REPORT-TEMPLATE.md](docs/qa-reports/QA-REPORT-TEMPLATE.md) | Reusable QA report template; actual milestone reports belong in docs/qa-reports/ |
 | design/prototype-v11.html | Original authoritative UI/UX reference |
 | design/design-system.md | Derived design guidance |
 | design/tokens.css | Extracted semantic tokens |

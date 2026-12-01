@@ -40,3 +40,6 @@ Use original V11 HTML, reset only isolated fixture storage, freeze date and seed
 
 ## Live verification and caveats
 Google/OAuth and actual Web Push require real configured credentials and supported browsers; mocks are not sufficient to claim live success. Provider push acceptance is not a guarantee of receipt or exact delivery time. Free-tier suspension, network failure and timezone changes with app closed must be documented. Owner reviews any open product items before milestone depending on them. Confirm no new feature or UX deviations before launch.
+
+## Independent QA reporting
+Claude Code verifies applicable criteria against actual implementation and test evidence under [07 — Development and independent QA workflow](07-development-workflow.md), without modifying implementation code during QA. Record source criteria, methods, evidence, limitations, findings, and retests in `docs/qa-reports/milestone-NN-qa.md` using the [QA report template](qa-reports/QA-REPORT-TEMPLATE.md). Unverified requirements must remain explicitly PARTIAL or NOT TESTED, never PASS. The QA verdict does not replace final Product Owner acceptance.
