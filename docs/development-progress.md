@@ -49,4 +49,4 @@ Final local run on 2026-12-02: `npm run lint` PASS (no warnings), `npm run typec
 ## Git references
 - `78ccf7e`: inspected documentation-only starting point.
 - `ae61577`: autonomous workflow, Product Owner clarifications, initial progress and setup instructions.
-- Implementation checkpoint: recorded after its commit below.
+- `a1f02aec9fe1e7ed5f125a81cce88919c246e57f`: protected foundation and initial task/project/label/resource/reminder workflows, six migrations, local tests, and paired V11 shell evidence. This is an in-progress checkpoint, not completed milestone acceptance.
