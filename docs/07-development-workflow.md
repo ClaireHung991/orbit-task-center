@@ -1,9 +1,9 @@
-# Development and independent QA workflow
+# Autonomous development and optional independent QA workflow
 
 ## Purpose and authority
 Productionize, not redesign. This workflow defines responsibilities, evidence, and approval gates; it does not replace or expand approved product or technical specifications. Preserve V11 visual design, UX, and interaction fidelity. Follow the authority and conflict rules in [AGENTS.md](../AGENTS.md); escalate unresolved product decisions to the Product Owner before dependent implementation.
 
-GitHub is the single source of truth for code, specifications, development progress, and QA reports. Record approved plans, implementation handoffs, QA findings, retests, and Product Owner decisions in repository documents or linked GitHub issues/PRs. Approval records must identify the milestone, approved scope or reviewed commit, date, and Product Owner decision. This project-record role does not change Supabase's authority for application data or Google's authority for calendar events.
+GitHub is the single source of truth for code, specifications, development progress, and QA reports. Record implementation plans, handoffs, self-test evidence, optional QA findings, retests, and Product Owner decisions in repository documents or linked GitHub issues/PRs. When an escalation or final product acceptance requires approval, its record must identify the scope or reviewed commit, date, and Product Owner decision. Routine implementation plans and milestone progression require no separate approval. This project-record role does not change Supabase's authority for application data or Google's authority for calendar events.
 
 ## Roles and responsibilities
 | Role | Responsibilities |

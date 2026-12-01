@@ -11,7 +11,7 @@ npm run dev
 
 Open `http://localhost:3000`. Without Supabase configuration, the app intentionally shows a setup state and does not expose a workspace or simulated owner session. Do not paste credentials into chat or commit `.env.local`.
 
-Run `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, and `npm run test:e2e`. Browser tests use locally installed Google Chrome and ports 3000/4173. Their separate Vite harness lives under `tests/` and uses mocked HTTP transport; it is not a production authentication bypass. PGlite tests execute actual PostgreSQL migrations, constraints, RLS and RPCs with a minimal emulated `auth.users`/`auth.uid` boundary. They do not validate hosted Supabase Auth, Realtime, or Google OAuth.
+Run `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, and `npm run test:e2e`. Run `npm run test:e2e:install` once to install WebKit into ignored `work/pw-browsers/`. Browser tests use locally installed Google Chrome plus this WebKit engine, and ports 3000/4173. Their separate Vite harness lives under `tests/` and uses mocked HTTP transport; it is not a production authentication bypass. PGlite tests execute actual PostgreSQL migrations, constraints, RLS and RPCs with a minimal emulated `auth.users`/`auth.uid` boundary. They do not validate hosted Supabase Auth, Realtime, or Google OAuth.
 
 ## Product Owner setup: isolated Supabase development project
 1. Create a free development project in Supabase. Do not connect production data. Keep its database password in your password manager.

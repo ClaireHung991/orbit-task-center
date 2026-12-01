@@ -38,3 +38,14 @@ Desktop.ini
 *.swp
 *.swo
 *~
+
+# Safe, intentionally blank configuration template
+!.env.example
+
+# Test artifacts and local scratch
+work/
+test-results/
+playwright-report/
+
+# Generated Next.js type declarations
+next-env.d.ts
