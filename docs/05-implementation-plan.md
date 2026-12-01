@@ -1,6 +1,6 @@
 # Implementation plan
 
-Each milestone follows [07 — Development and independent QA workflow](07-development-workflow.md): Codex inspects specs/reference and proposes a plan; the Product Owner approves it; Codex implements approved scope, runs tests, and reports evidence and blockers; Claude Code independently reviews and tests, reports findings, and retests Codex fixes with regression checks; the Product Owner completes UAT and gives final approval before the next milestone. Use private repo, separate dev/test/prod environments as practical. Agent chooses exact code structure. No production provisioning/deploy without approval.
+Each milestone follows [07 — Autonomous development and optional independent QA workflow](07-development-workflow.md): Codex reviews specifications, plans, implements, tests, self-reviews, fixes, records evidence, commits, and proceeds automatically where dependencies permit. Claude Code QA is optional at the Product Owner's request. Retain all deliverables, exit criteria, and applicable owner UAT evidence; routine plan/milestone approvals are not development gates. Escalate only under document 07. Use separate dev/test/prod environments as practical. No production provisioning/deploy without required authorization.
 
 | Milestone | Deliverables | Exit criteria |
 |---|---|---|

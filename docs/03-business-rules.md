@@ -44,3 +44,9 @@ Case-insensitive unique names per owner. Rename reflected everywhere. Delete rem
 - URL identity: recommend trim, parse HTTP(S), normalize scheme/host/default port with URL parser, preserve path/query/fragment semantics; no tracking stripping or remote fetch. Document exact canonicalization and test.
 - Backup restore semantics for reminder delivery history and previously sent future-local times: preserve sent marker, do not replay; exclude transport secrets. Validate transaction and reconcile after restore.
 - Theme and exact UX of new settings/delete controls should be derived from existing V11 components; owner approves any substantive visual/flow change.
+
+## Product Owner clarifications — 2026-12-01
+- Project tasks without an explicitly selected section default to the first section by position. Projects must retain at least one section; deletion of the final section is disallowed. Preserve confirmation and task-cascade behavior for other section deletions.
+- Production exposes Calendar through Today/Home only; omit the AI context preview and standalone Calendar page.
+- The latest foreground owner device determines reminder timezone; background devices must not overwrite it. DST gaps shift forward to the next valid local time; folds use the earlier instant. A timezone change making an unsent reminder past expires it rather than backfilling.
+These explicit decisions resolve the corresponding open items above. No other product scope changes are approved.

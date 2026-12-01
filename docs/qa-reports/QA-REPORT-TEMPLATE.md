@@ -7,7 +7,7 @@
 - Reviewer: <Claude Code / reviewer identity>
 - Review date: <YYYY-MM-DD, timezone>
 - Reviewed Git commit hash: <full implementation commit SHA>
-- Approved plan and Product Owner plan approval: <GitHub links>
+- Implementation plan and scope: <GitHub links; Product Owner decision only if escalation applied>
 - Implementation handoff: <GitHub link>
 - Review state: <IN PROGRESS / COMPLETE>
 
@@ -72,7 +72,7 @@ Do not overwrite initial failures. Record each actual retest, or explicitly stat
 
 PARTIAL or NOT TESTED requirements are not passes. Unverified required exit criteria prevent QA approval. This verdict does not replace final Product Owner approval.
 
-## Product Owner acceptance — separate from QA
+## Product Owner product acceptance — separate from optional QA
 Record only an actual Product Owner decision; otherwise state that acceptance is pending.
 
 - Decision and date: <pending, or recorded decision/date>
@@ -80,4 +80,4 @@ Record only an actual Product Owner decision; otherwise state that acceptance is
 - Accepted implementation commit: <full SHA, if approved>
 - Owner UAT and UI/UX approval evidence: <links>
 - Disposition of remaining minor issues: <explicit decisions and follow-up>
-- Authorization to proceed to the next milestone: <Product Owner decision link, or pending>
+Independent QA and this acceptance record are not routine milestone progression gates.
